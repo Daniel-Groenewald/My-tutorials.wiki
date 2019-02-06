@@ -4,13 +4,41 @@ The polarimetry mode of the Robert Stobie Spectrograph (RSS) on the South Africa
 
 Enrico Kotze has also developed a graphical user interface (GUI) for the polSALT software to aid in the reduction process. The GUI can be downloaded [here](http://www.saao.ac.za/~ejk/polsalt/code/reducepoldataGUI-v1.3.tar.gz) and the installation instructions are also included in the tarball. The advantage in using the GUI is that it follows a stepwise approach to the reduction of spectro-polarimetric data as opposed to the 'all-in-one' approach of the current command line master script used in the polSALT beta version. This allows the user to evaluate and redo, if necessary, each reduction step before proceeding to the next step. Most importantly, the GUI visualises the extraction of a target spectrum with interactive settings to select appropriate extraction and background windows. 
 
-# The reduction process
-
 Please note that I'll be using the polSALT GUI throughout the tutorial. 
 
-Launching the GUI (via terminal): `python -W ignore reducepoldataGUI.py &`
+## Unpacking the data
 
-<img src="/home/dviljoen/Desktop/Work/wiki/Figures/GUI_1.png" />
+The data supplied from SALT is supplied to users as a single tarball and contains a raw and product folder. The unprocessed and processed data are respectively stored in the raw and product folder.
+
+The polSALT software ALWAYS starts from the raw folder.
+
+# The reduction process
+
+We start by launching the GUI (via the terminal): `python -W ignore reducepoldataGUI.py &`. You will be greeted with the following screen once the command has been executed:
+<img src="Figures/GUI_1_wiki.png" alt="Gui 1" />
+
+When you run the command for the first time it may take a little while for the GUI to pop. You first need to specify/confirm a few file locations before you can start the data reduction process.  
+
+<ul style="list-style-type:disc;">
+  <li>POLSALT code directory: this is the folder where you have installed the polSALT software.</li>
+  <li>Top level data directory: this is the folder where your data is located.</li>
+  <li>Raw data directory: the sofware will automatically </li>
+  <li>Science data directory: the sofware will automatically </li>
+</ul>  
+
+
+
+
+
+<!--
+
+<figure>
+<img src="Figures/GUI_1_censored.jpg" alt="Gui 1" />
+<figcaption>
+ Small picture of a kitten, graciously shared by <a href="http://placekitten.com">placekitten.com</a>
+ </figcaption>
+</figure>
+-->
 
 # The workflow: 
 
