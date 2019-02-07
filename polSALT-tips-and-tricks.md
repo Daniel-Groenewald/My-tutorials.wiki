@@ -2,7 +2,7 @@
 
 The polarimetry mode of the Robert Stobie Spectrograph (RSS) on the South African Large Telescope (SALT) is able to observe spectro-polarimetry data that are either linearly or circularly polarized. The data can be reduced using the polSALT software. The beta version of the polSALT software, written by Kenneth Nordsieck, will be used throughout this tutorial. Please refer to [this page](https://github.com/saltastro/polsalt) for the download and installation instructions.
 
-Enrico Kotze has also developed a graphical user interface (GUI) for the polSALT software to aid in the reduction process. The GUI can be downloaded [here](http://www.saao.ac.za/~ejk/polsalt/code/reducepoldataGUI-v1.3.tar.gz) and the installation instructions are also included in the tarball. The advantage in using the GUI is that it follows a stepwise approach to the reduction of spectro-polarimetric data as opposed to the 'all-in-one' approach of the current command line master script used in the polSALT beta version. This allows the user to evaluate and redo, if necessary, each reduction step before proceeding to the next step. Most importantly, the GUI visualises the extraction of a target spectrum with interactive settings to select appropriate extraction and background windows. 
+Enrico Kotze has also developed a graphical user interface (GUI) for the polSALT software to aid in the reduction process. The GUI can be downloaded [here](http://www.saao.ac.za/~ejk/polsalt/code/) and the installation instructions are also included in the tarball. The advantage in using the GUI is that it follows a stepwise approach to the reduction of spectro-polarimetric data as opposed to the 'all-in-one' approach of the current command line master script used in the polSALT beta version. This allows the user to evaluate and redo, if necessary, each reduction step before proceeding to the next step. Most importantly, the GUI visualises the extraction of a target spectrum with interactive settings to select appropriate extraction and background windows. 
 
 Please note that I'll be using the polSALT GUI throughout the tutorial. 
 
@@ -26,8 +26,11 @@ When you run the command for the first time it may take a little while for the G
   <li>Science data directory: this folder is automatically created when polSALT is run and contains the output from the software.</li>
 </ul>  
 
-From the drop down menu in the figure, one can see the six different reduction steps of the polSALT software. We will go through these steps one-by-one.
+From the drop down menu in the figure, one can see the six different reduction steps of the polSALT software. A detailed discussion of these steps are available [here](https://github.com/Daniel-Groenewald/My-tutorials/wiki/Wokflow-of-the-polSALT-software) for the interested reader. For now though we will jump straight into the data reduction process and approach these steps one-by-one.
 
+### Step 1: Basic/raw image reduction:
+
+From the GUI's drop down menu, select "raw image reduction". This step performs basic CCD image reductions such as overscan subtraction, gain and crosstalk corrections and mosaicing. No user input is required here and output from this step is displayed in the terminal. The output of this step is saved in "mxgbPp..." fits files.
 
 
 
