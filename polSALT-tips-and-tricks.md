@@ -30,10 +30,10 @@ From the drop down menu in the figure, one can see the six different reduction s
 
 ### Step 1: Basic/raw image reduction:
 
-From the GUI's drop down menu, select "raw image reduction". This step performs basic CCD image reductions such as overscan subtraction, gain and crosstalk corrections and mosaicing. No user input is required here and output from this step is displayed in the terminal. The output of this step is saved in "mxgbPp..." fits files.
+From the GUI's drop down menu, select "raw image reduction". This step performs basic CCD image reductions such as overscan subtraction, gain and crosstalk corrections and mosaicing. Once the selection has been made, the input fits files can be listed by pressing the "Show Files" button. The user now needs to select the files on which the reduction step will be performed; this is done by pressing the "Select all" button (each files will now have a tick). Continue by pressing "Ok", some output will be printed in the terminal to indicate the progress of this data reduction step and if successfully executed, you should find the output "mxgbPp..." fits files in the sci folder.
 
 ### Step 2: Wavelength calibration:
-
+[[Figures/GUI_2_wiki.png]]
 
 
 <!--
