@@ -10,11 +10,11 @@ Please note that I'll be using the polSALT GUI throughout the tutorial.
 
 The data supplied from SALT is supplied to users as a single tarball and contains a raw and product folder. The unprocessed and processed data are respectively stored in the raw and product folder.
 
-The polSALT software **ALWAYS** starts from the raw folder.
+The polSALT software **ALWAYS** uses the raw folder as the initial starting point for the reduction process.
 
 # The reduction process
 
-We start by launching the GUI (via the terminal): `python -W ignore reducepoldataGUI.py &`. You will be greeted with the following screen once the command has been executed:
+We start by launching the GUI (via the terminal): `python -W ignore home/polsalt-beta/reducepoldataGUI.py &`. You will be greeted with the following screen once the command has been executed:
 [[Figures/GUI_1_wiki.png]]
 
 When you run the command for the first time it may take a little while for the GUI to pop up. We also need to specify/confirm a few file locations before the data reduction process can be started.  
@@ -22,9 +22,12 @@ When you run the command for the first time it may take a little while for the G
 <ul style="list-style-type:disc;">
   <li>POLSALT code directory: this is the folder where you have installed the polSALT software.</li>
   <li>Top level data directory: this is the folder where your data is located.</li>
-  <li>Raw data directory: the sofware will automatically </li>
+  <li>Raw data directory: this is the folder that contains the raw SALT data. </li>
   <li>Science data directory: this folder is automatically created when polSALT is run and contains the output from the software.</li>
 </ul>  
+
+From the drop down menu in the figure, one can see the six different reduction steps of the polSALT software. We will go through these steps one-by-one.
+
 
 
 
