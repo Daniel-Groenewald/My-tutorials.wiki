@@ -15,9 +15,9 @@ The polSALT software **ALWAYS** starts from the raw folder.
 # The reduction process
 
 We start by launching the GUI (via the terminal): `python -W ignore reducepoldataGUI.py &`. You will be greeted with the following screen once the command has been executed:
-<img src="Figures/GUI_1_wiki.png"/>
+[[Figures/GUI_1_wiki.png]]
 
-When you run the command for the first time it may take a little while for the GUI to pop and we need to specify/confirm a few file locations before the data reduction process can be started.  
+When you run the command for the first time it may take a little while for the GUI to pop up. We also need to specify/confirm a few file locations before the data reduction process can be started.  
 
 <ul style="list-style-type:disc;">
   <li>POLSALT code directory: this is the folder where you have installed the polSALT software.</li>
